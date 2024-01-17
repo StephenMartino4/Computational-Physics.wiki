@@ -1,5 +1,5 @@
 Welcome to the Computational-Physics wiki!
-'''python
+```python
 def lucky7(testvalue):
   """check if the input number is equal to 7 (and between 1 and 10)"""
   print(f"I think you entered {testvalue:.0f}")
