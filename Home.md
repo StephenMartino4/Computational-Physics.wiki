@@ -8,7 +8,7 @@ This part of the lab was to fix broken lines of code to avoid syntax errors.
 song = "Believer"
 artist = "Imagine Dragons"
 print(f"{song} is sung by \n\t {artist}")
-
+```
 ## markdown
 This part of the lab had to do with visual formatting of the words in italic, bold, or in latex format.
 
