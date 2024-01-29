@@ -8,8 +8,9 @@ song = "Believer"
 artist = "Imagine Dragons"
 print(f"{song} is sung by \n\t {artist}")
 
-markdown
-formatted printing
+markdown: This part of the lab had to do with visual formatting of the words in italic, bold, or in latex format.
+
+formatted printing: This part of the lab
 loops
 conditionals
 functions
