@@ -12,7 +12,12 @@ print(f"{song} is sung by \n\t {artist}")
 ## markdown
 This part of the lab had to do with visual formatting of the words in italic, bold, or in latex format.
 
-formatted printing: This part of the lab
+## formatted printing
+This part of the lab had to do with printf statements that allow for easier displaying of values to specific decimal places, among other things.
+# we can limit the number of decimal places that it prints
+# in the statement below, I ask python to print the first two digits after the decimal point
+print(f"my ratio = {myratio:.2f}")
+
 loops
 conditionals
 functions
