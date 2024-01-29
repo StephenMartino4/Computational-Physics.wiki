@@ -74,8 +74,7 @@ plt.ylabel("y (meters)")
 plt.title("Position vs Time",fontsize=20)
 plt.legend()
 ```
-
-#Important Figures
+## Important Figures
 This part of the lab demonstrates the proper plotting of figures and how python can be used analytically
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/1cfba456-a29d-4a03-99d2-fc205981cef4)
 
