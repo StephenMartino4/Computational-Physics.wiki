@@ -220,3 +220,14 @@ def koch_snowflake(order, scale=10):
     x, y = points.real, points.imag
     return x, y
 ```
+## Important figures
+This part of the lab is key, especially in this lab, as it allows the user to visualize the data, and see trends
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/e9719074-3637-4cb3-a0fd-4725bc354140)
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/2713b7c3-bdad-4793-8ad8-f9a720a06e6f)
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/fee82907-d419-49f8-b3a6-e9e883b8ad81)
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/21bd9bcf-dfe0-4985-8d56-7a6aa3cf5050)
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/99e5b0d8-0752-44a3-ada3-9de18fa7d0e8)
