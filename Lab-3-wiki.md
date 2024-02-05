@@ -8,7 +8,6 @@ An ordinary differential equation is a differential equation that is only depend
 A Taylor expansion of a function is an infinite sum of terms that are expressed in terms of the function's derivatives at a single point. Taylor expansions are important because they can be used to calculate the value of an entire function at every point.
 
 The Euler Method is a numerical technique used to approximate the solution to ordinary differential equations. It is based on the idea of approximating the derivative of a function at a given point using a finite difference approximation. The Euler Method is useful for approximating solutions to differential equations because it provides a simple and computationally efficient approach to solving ODEs numerically. It allows us to approximate solutions even for complex differential equations where analytical solutions may not be feasible.
-
 ## This Lab
 In this lab, we apply the Euler Method to approximate how the number of Uranium atoms declines as a function of time. While it's possible to solve the decay equation analytically, using the Euler Method offers a practical way to introduce numerical methods and explore the impact of different numerical choices on the accuracy of our results.
 
@@ -24,9 +23,31 @@ def meanSTD(myarray):
   return mean, std
 ```
 ## Radioactive Decay
-This part of the lab got us into the Euler method.
- 
+This part of the lab got us into the Euler method. We did all the derivations to show how we can get into the code and plots.
+```python
+# write function initialize here
+def initialize(N0, tau, tmax, dt):
+  '''This function initializes the euler method formula and takes in a few variables from the euler method and returns two arrays from time and the surviving nuclei'''
+  nsteps = int(tmax/dt)
+  t = np.zeros(nsteps)
+  n_nuclei = np.zeros(nsteps)
+  n_nuclei[0] = N0
+  return t, n_nuclei
+```
+## Visualizing Results
+This part of the lab has to do with plotting our Euler method calculations with different time steps.
+```python
+# plot the number of nuclei versus time using black squares
+plt.figure()
+plt.plot(t, n_nuclei, c = "black", marker = "s", markersize = 4)
+plt.title("Plot of Nuclei vs time")
+plt.xlabel("Time(s)")
+plt.ylabel("Nuclei")
+# plot the analytic solution using a solid red line
+tline = np.linspace(0, tmax, 100)
+yfit = N0*np.exp(-tline/tau)
+plt.plot(tline, yfit, c = "red")
+``` 
 ## Important Plots/Figures
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/9515d752-1791-4787-920b-fc0eccae2f83)
-
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/5d399064-7dcd-4d85-8930-045adc4cacd5)
