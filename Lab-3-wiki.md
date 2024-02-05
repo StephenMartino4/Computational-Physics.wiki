@@ -6,8 +6,13 @@ The goal of this lab is to use the Euler method to model system that are changin
 An ordinary differential equation is a differential equation that is only dependent on one single independent variable.
 
 A Taylor expansion of a function is an infinite sum of terms that are expressed in terms of the function's derivatives at a single point. Taylor expansions are important because they can be used to calculate the value of an entire function at every point.
+
+The Euler Method is a numerical technique used to approximate the solution to ordinary differential equations. It is based on the idea of approximating the derivative of a function at a given point using a finite difference approximation. The Euler Method is useful for approximating solutions to differential equations because it provides a simple and computationally efficient approach to solving ODEs numerically. It allows us to approximate solutions even for complex differential equations where analytical solutions may not be feasible.
+
 ## This Lab
-Euler Method
+In this lab, we apply the Euler Method to approximate how the number of Uranium atoms declines as a function of time. While it's possible to solve the decay equation analytically, using the Euler Method offers a practical way to introduce numerical methods and explore the impact of different numerical choices on the accuracy of our results.
+
+The time step in the Euler Method plays a crucial role in determining the accuracy of the numerical approximation. A smaller time step typically leads to a more accurate result but requires more computational effort (more points on graph). Conversely, a larger time step may result in faster computations but may sacrifice accuracy. To illustrate the effect of the time step on accuracy, we generated a graph that demonstrates how different time step sizes affect the accuracy of our results. This graph allows us to visualize the trade-off between computational efficiency and accuracy in the Euler Method.
 ## Function Warm Up
 This part of the lab gave us a refresher on writing functions in one cell, and calling it in another cell.
 ```python
@@ -19,4 +24,9 @@ def meanSTD(myarray):
   return mean, std
 ```
 ## Radioactive Decay
-This part of the lab got us into the Euler method. 
+This part of the lab got us into the Euler method.
+ 
+## Important Plots/Figures
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/9515d752-1791-4787-920b-fc0eccae2f83)
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/5d399064-7dcd-4d85-8930-045adc4cacd5)
