@@ -23,7 +23,7 @@ def meanSTD(myarray):
   return mean, std
 ```
 ## Radioactive Decay
-This part of the lab got us into the Euler method. We did all the derivations to show how we can get into the code and plots.
+This part of the lab got us into the Euler method. We did all the derivations to show how we can get into the code and plots. We initialize the data in a function below.
 ```python
 # write function initialize here
 def initialize(N0, tau, tmax, dt):
@@ -32,6 +32,17 @@ def initialize(N0, tau, tmax, dt):
   t = np.zeros(nsteps)
   n_nuclei = np.zeros(nsteps)
   n_nuclei[0] = N0
+  return t, n_nuclei
+```
+## Implementing Euler Data
+This part of the lab got us into a function that calculates 2 arrays based on specific time steps that are one of the parameters.
+```python
+# write your calculate function here
+def calculate(t, n_nuclei, dt, tau):
+  '''This function implements the euler method by looping through an array and returning 2 arrays based on the inputs given'''
+  for i in range(1,len(t)):
+    n_nuclei[i] = n_nuclei[i-1] - n_nuclei[i-1]/tau * dt
+    t[i] = t[i-1] + dt
   return t, n_nuclei
 ```
 ## Visualizing Results
