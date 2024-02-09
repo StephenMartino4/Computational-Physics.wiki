@@ -62,3 +62,12 @@ plt.plot(tline, yfit, c = "red")
 ## Important Plots/Figures
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/9515d752-1791-4787-920b-fc0eccae2f83)
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/5d399064-7dcd-4d85-8930-045adc4cacd5)
+
+## Wiki From Lecture 2/7
+The Euler Method is particularly useful because it provides a straightforward and computationally efficient approach to solving ODEs numerically. It is widely used in various fields such as physics, engineering, and computer science for modeling dynamic systems and solving differential equations where analytical solutions are not feasible.
+
+In addition to simple forces like gravity, the Euler Method can be extended to model more complicated forces encountered in real-world scenarios. These forces may include air resistance, friction, electromagnetic forces, and more. By incorporating these forces into the equations of motion, we can create more realistic simulations and predictions of the behavior of physical systems.
+
+The smaller the timestep, the more accurate the results. Think of it being an image with a higher resolution.
+
+In regards to what timestep to use, I changed the timestep to different values, and compared the resulting graphs with the original graph. The graphs did not look good by comparison. For example, changing the timestep to 10 seconds resulted in an ugly graph. Keeping a low timestep results in good looking graphs. 
