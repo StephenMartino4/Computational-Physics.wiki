@@ -163,8 +163,6 @@ def mcintegrate(visualize = False):
   '''This function calculates the area of of the half circle using the monte carlo method, and plots the randomly generated points'''
   #set constants
   mysize = 100000
-  yes = 0
-  no = 0
   #generate random arrays for x and y of size mysize
   xrandom = np.random.uniform(low=-2,high=2,size=mysize)
   yrandom = np.random.uniform(low=0,high=2,size=mysize)
@@ -204,7 +202,8 @@ mcintegrate(visualize=True)
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/123a753b-5b3c-46e1-948f-f99f3558117e)
 
 These plots above were just a test to visualize
-![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/c56b82a1-6499-4c1b-9add-d338a9bfff13)
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/a8b789e6-c306-4234-8f27-02b935262850)
+
 
 
 
