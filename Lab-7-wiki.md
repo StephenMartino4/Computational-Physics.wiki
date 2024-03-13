@@ -162,7 +162,7 @@ This part of the lab uses a plot to determine the area of the half circle by cre
 def mcintegrate(visualize = False):
   '''This function calculates the area of of the half circle using the monte carlo method, and plots the randomly generated points'''
   #set constants
-  mysize = 50000
+  mysize = 100000
   yes = 0
   no = 0
   #generate random arrays for x and y of size mysize
@@ -177,23 +177,17 @@ def mcintegrate(visualize = False):
   plt.figure(figsize=(8,5))
   #create a test array by calling mycircle
   ytest = mycircle(xrandom)
+
+  goodflag = yrandom < ytest
+  print("number of good points = ",np.sum(goodflag))
+  plt.plot(xrandom[goodflag],yrandom[goodflag],'bo',label='good values',markersize = 3)
+  plt.plot(xrandom[~goodflag],yrandom[~goodflag],'ro',label='bad values',markersize = 3)
   #loop through x random array
-  for i in range(len(xrandom)):
-    #compare the y value in the random array to the y value in the test array
-    if yrandom[i] < ytest[i]:
-      #plot blue
-      plt.plot(xrandom[i],yrandom[i],"bo",markersize = 4)
-      #count it
-      yes += 1
-    else:
-      #plot red
-      plt.plot(xrandom[i],yrandom[i],"ro",markersize = 4)
-      #count it
-      no += 1
+  area = np.sum(goodflag)/mysize*8
   #plot the black semicircle arc
   plt.plot(x,y,"k",linewidth=5.0, label = "Function")
   plt.xlabel("X")
-  plt.title(f"The area is {yes/(no+yes)*8}")
+  plt.title(f"The area is {area}")
   plt.ylabel("Y")
   plt.legend()
 ```
@@ -210,7 +204,8 @@ mcintegrate(visualize=True)
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/123a753b-5b3c-46e1-948f-f99f3558117e)
 
 These plots above were just a test to visualize
-![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/2f30010c-5228-4d14-aedb-48745630262b)
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/c56b82a1-6499-4c1b-9add-d338a9bfff13)
+
 
 
 
