@@ -195,10 +195,13 @@ mcintegrate(visualize=True)
 ```
 ## Important plots/figures
 1 sigma
+
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/cad95dc3-5469-4717-9ebe-404f43fc994e)
 2 sigma
+
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/f853599d-0aa7-4eaf-956d-33bb527efaf3)
 3 sigma
+
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/123a753b-5b3c-46e1-948f-f99f3558117e)
 
 These plots above were just a test to visualize
