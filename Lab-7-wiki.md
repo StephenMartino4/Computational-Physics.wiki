@@ -1,9 +1,9 @@
 Lab 7 wiki
 ## Goal
-The goal of this lab is to utilize the trapezoid integration method to 
+The goal of this lab is to utilize the trapezoid integration method to find the area under the curve. This builds off of worksheet activity that we did before the lab in class. By creating a bunch of trapezoids, using the trapezoid area equation, we can line them up next to each other and add, finding the total area of the arc.
 ## Overview
 ## Part 1: Write a Function to Implement the Trapezoid Integration Method
-This part of the lab has us write a function called trap that uses the trapezoid method to use input parameters x and y and returns the area
+This part of the lab has us write a function called trap that uses the trapezoid method to take input parameters x and y and return the area
 ```python
 # write your function here
 def trap(x,y):
@@ -15,7 +15,7 @@ def trap(x,y):
   return a
 ```
 ## Part 2:  Calculate the Area Under the Half Circle
-This part of the lab has us write a function called mycircle that takes in an x value and an optional radius value and returns the y value of the circle
+This part of the lab has us write a function called mycircle that takes in an x value and an optional radius value and returns the y value of the circle. This will help a lot in this lab to get the respective y value to an x value.
 ```python
 # write your function mycircle here
 def mycircle(x,r=2):
@@ -65,7 +65,7 @@ print(f"The known area under the curve is: {known:.6}")
 print(f"The percent error is: {percentError:.2}%")
 ```
 ## Part 3: Integral of the Gaussian Distribution
-This part of the lab uses the gaussian function to find f(x) given the x values, the mean, and sigma
+This part of the lab uses the gaussian function to find f(x) given the x values, the mean, and sigma. This is another way to get the area under the curve.
 ```python
 def mygauss(x,mean,sigma):
   '''This function uses the gaussian function to find fx given x, mean, and sigma'''
@@ -126,7 +126,7 @@ error = np.abs(measured-expected)/expected*100
 print(f"The percent error is: {error:.6}%")
 ```
 ## Part 4: Using Python Built-In Functions
-This part of the lab has to do with using built-in libraries to integrate via the trapezoid method
+This part of the lab has to do with using built-in libraries to integrate via the trapezoid method. This is important because we can compare this method to the prior method.
 ```python
 # import scipy.integrate.trapezoid
 from scipy.integrate import trapz
