@@ -203,7 +203,7 @@ mcintegrate(visualize=True)
 
 These plots above were just a test to visualize
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/a8b789e6-c306-4234-8f27-02b935262850)
-
+This plot above shows the Monte Carlo at work. You can see the points under the arc are in blue, and the ones above the arc are in red.
 
 
 
