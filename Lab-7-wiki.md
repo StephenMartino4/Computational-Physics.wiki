@@ -1,6 +1,6 @@
 Lab 7 wiki
 ## Goal
-There are many techniques for implementing numerical integration. In this lab, we will write code to implement the trapezoid method of integration. We will use this function to calculate the integral in several different physical situations. We will compare our function with python's built-it numerical integrators.
+There are a lot of techniques to implement numerical integration. In this lab, we will implement the trapezoid method of integration. We will use this function to calculate the integral in several different physical situations. We will compare our function with python's built-it numerical integrators.
 ## Overview
 ## Part 1: Write a Function to Implement the Trapezoid Integration Method
 This part of the lab has us write a function called trap that uses the trapezoid method to use input parameters x and y and returns the area
