@@ -208,6 +208,7 @@ Yes
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/0e8a87fe-4977-4195-b928-bb313dfe6a7d)
 
 This plot is important because it illustrates the 3 cosine waves and the summed wave. We can then resort back to this graph later to compare.
+
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/4bf54b50-5230-49f3-87c6-b5a8eb371527)
 
 This plot is great for seeing the 3 peaks at three different frequencies.
