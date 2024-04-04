@@ -274,3 +274,33 @@ for i,o in enumerate(om):
 plt.plot(t,sumwave,lw='3',color='k',ls='-',label='Sum',alpha=0.5)
 plt.legend()
 ```
+```python
+plt.figure()
+plt.plot(np.abs(c),'bo')
+plt.plot(np.abs(d),'ro',markersize = 12,mfc="None")
+plt.xlabel("Frequency(Hz)")
+plt.ylabel("Amplitude of Fourier Coefficient")
+```
+## Part 2: The Inverse Fourier Transform
+This part of the lab has us use the built in fft and then the ifft functions to implement on our summed cosine wave. We can compare the output of the ifft, labeled ynew, with the original wave, labeled sumwave. We can do this by plotting both waves on the same plot.
+```python
+n=len(t)
+TMAX = (t[1]-t[0])*(n-1)
+df = 1/TMAX # this is the lowest frequency we can sample
+
+frequency=np.arange(int(n//2)+1)*df
+```
+```python
+# your code here
+from numpy import fft
+
+Y = np.fft.rfft(sumwave)
+ynew = np.fft.irfft(Y)
+```
+```python
+# your plot here
+plt.figure()
+plt.plot(t,ynew)
+plt.plot(t,sumwave,'ko')
+```
+## Part 3: Filter out noise from an audio signal
