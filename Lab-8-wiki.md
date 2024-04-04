@@ -251,7 +251,10 @@ def dft(y):
       c[n]+=y[m]*np.exp(-2j*np.pi*m*n/N)
   return c
 ```
-We can now recreate our composite cosine wave from part 1.
+We can now recreate our composite cosine wave from part 1. Upon analyzing the results from this part and from the numpy.fft.fft function, the two graphs are definitely different. Here they are side by side:
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/c32cbfd8-82fa-4f5e-96f9-58799501d2e3)
+
 ```python
 # rebuild sum of 3 cosine waves here
 om = np.array([np.pi,2*np.pi,4*np.pi])
