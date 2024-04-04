@@ -345,4 +345,92 @@ plt.plot(time,sumwave)
 plt.plot(time,filteredwave)
 ```
 ## Part 4: Read in wav file and analyze it
-This part of the lab has us read in 
+This part of the lab has us read in wav files. We will study different combinations of waves. We will look at different instruments playing the same C4 note. 
+```python
+#url='https://www.ee.columbia.edu/~dpwe/sounds/instruments/trumpet-C4.wav'
+#url='https://www.ee.columbia.edu/~dpwe/sounds/instruments/violin-C4.wav'
+#url='https://www.ee.columbia.edu/~dpwe/sounds/instruments/flute-C4.wav'
+#url='https://www.ee.columbia.edu/~dpwe/sounds/instruments/piano-C4.wav'
+
+Audio(url=url)
+```
+```python
+!wget https://www.ee.columbia.edu/~dpwe/sounds/instruments/piano-C4.wav -O pianoC4.wav
+!wget https://www.ee.columbia.edu/~dpwe/sounds/instruments/trumpet-C4.wav -O trumpetC4.wav
+!wget https://www.ee.columbia.edu/~dpwe/sounds/instruments/violin-C4.wav -O violinC4.wav
+!wget https://www.ee.columbia.edu/~dpwe/sounds/instruments/flute-C4.wav -O fluteC4.wav
+```
+```python
+samplerateV, signalV = wavfile.read('violinC4.wav')
+samplerateP, signalP = wavfile.read('pianoC4.wav')
+samplerateT, signalT = wavfile.read('trumpetC4.wav')
+samplerateF, signalF = wavfile.read('fluteC4.wav')
+```
+```python
+Audio(data=signalV, rate=samplerateV)
+Audio(data=signalP, rate=samplerateP)
+Audio(data=signalT, rate=samplerateT)
+Audio(data=signalF, rate=samplerateF)
+```
+```python
+# here is an example of how to plot the violin data
+NV = len(signalV)
+TV = 1/samplerateV
+tV = NV/samplerateV # length of recording
+t_arrayV = np.arange(0,tV,TV)
+
+NP = len(signalP)
+TP = 1/samplerateP
+tP = NP/samplerateP # length of recording
+t_arrayP = np.arange(0,tP,TP)
+
+NT = len(signalT)
+TT = 1/samplerateT
+tT = NT/samplerateT # length of recording
+t_arrayT = np.arange(0,tT,TT)
+
+NF = len(signalF)
+TF = 1/samplerateF
+tF = NF/samplerateF # length of recording
+t_arrayF = np.arange(0,tF,TF)
+plt.figure(figsize=(10,15))
+plt.subplot(4,1,1)
+plt.plot(t_arrayV,signalV)
+plt.xlabel("time (sec)")
+plt.ylabel("amplitude")
+
+plt.subplot(4,1,2)
+plt.plot(t_arrayP,signalP)
+plt.xlabel("time (sec)")
+plt.ylabel("amplitude")
+
+plt.subplot(4,1,3)
+plt.plot(t_arrayT,signalT)
+plt.xlabel("time (sec)")
+plt.ylabel("amplitude")
+
+plt.subplot(4,1,4)
+plt.plot(t_arrayF,signalF)
+plt.xlabel("time (sec)")
+plt.ylabel("amplitude")
+```
+## Important Plots
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/bf0af08d-d619-4fff-99e1-3a8ff6ccaab9)
+
+This plot shows how we can map the one function onto the other function. The plots line up perfectly.
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/42988221-312a-4c39-920c-afae03d415dc)
+
+This plot details both the ynew and sumwave plots. The ynew plot is the inverse Fourier transform. 
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/49be101d-b8d1-45dd-bde8-68ae8dc7035d)
+
+This important plot is the unfiltered audio signal. You can tell by looking at how jagged it is.
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/2f8a13c9-675d-403c-a778-7373eb19279c)
+
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/e3e869b8-09e4-4730-8cd6-f5920223f6b7)
+
+This plot maps the filtered wave onto the unfiltered wave. Notice the orange wave is smooth and uniform.
+
