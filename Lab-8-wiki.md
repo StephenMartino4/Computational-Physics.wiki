@@ -224,3 +224,49 @@ This plot illustrates the waveforms for both a piano and trumpet.
 ![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/a4f4f06e-a47c-46af-b154-47d7260b3f6b)
 
 This plot graphs the frequency spectra for both instruments.
+
+
+## Part 2 of the Lab
+## Goal
+The goal of this lab was to create our own FFT, and do inverse Fourier transforms on them. We will also take in audio signals and filter them. Lastly, our goal is to read in a wav file and analyze it.
+## Part 1: Code Your Own FFT
+This part of the lab has us use the slides from class and create our own version of the discrete Fourier transform.
+```python
+from numpy import zeros
+from cmath import exp,pi
+
+# your function here
+def dft(y):
+  """
+  PARAMETERS
+  y: array giving amplitude at evenly spaced time intervals
+  RETURN
+  c: fourier coefficients
+  """
+  # you can copy code from the slides
+  N = len(y)
+  c = np.zeros(N//2+1,complex)
+  for n in range(N//2+1):
+    for m in range(N):
+      c[n]+=y[m]*np.exp(-2j*np.pi*m*n/N)
+  return c
+```
+We can now recreate our composite cosine wave from part 1.
+```python
+# rebuild sum of 3 cosine waves here
+om = np.array([np.pi,2*np.pi,4*np.pi])
+Twave = 2*np.pi/om
+print(Twave)
+amp = [0.5,1,0.75]
+phi = [np.pi/2,np.pi,3*np.pi/2]
+phi = np.zeros(len(om))
+t = np.linspace(0,4,100)
+plt.figure()
+sumwave = np.zeros(len(t))
+for i,o in enumerate(om):
+  y = amp[i]*np.cos(om[i]*t+phi[i])
+  sumwave += y
+  plt.plot(t,y,label=f"cos wave {i}")
+plt.plot(t,sumwave,lw='3',color='k',ls='-',label='Sum',alpha=0.5)
+plt.legend()
+```
