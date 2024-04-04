@@ -304,3 +304,45 @@ plt.plot(t,ynew)
 plt.plot(t,sumwave,'ko')
 ```
 ## Part 3: Filter out noise from an audio signal
+This part of the lab has us write code to filter out noise from an audio signal. We will start by generating a sine or cosine function with a frequency of 1 Hz. Finally, we will write a function to filter out the noise and return a cleaned function.
+```python
+# Your code here to construct input signal
+frequency = 1
+T = 1/frequency
+time = np.linspace(0,4*T,1000)
+sumwave = np.cos(2*np.pi*frequency*time)
+sumwave += 0.1*np.cos(2*np.pi*10*frequency*time)
+sumwave += 1/15*np.cos(2*np.pi*15*frequency*time)
+
+# plot the input signal
+plt.figure()
+plt.plot(time,sumwave)
+```
+```python
+def filter_noise(y,t,fmax=5):
+  # take the fft
+  Y = np.fft.rfft(y)
+  yfiltered = Y.copy()
+
+  # filter noise - any frequencies above fmax
+  TMAX = (t[1]-t[0])*(len(t)-1)
+  df = 1/TMAX # this is the lowest frequency we can sample
+  frequency=np.arange(int(len(t)//2)+1)*df
+  for f in range(len(frequency)):
+    if frequency[f] >= fmax:
+      yfiltered[f] = 0
+  # take the ifft of the filtered wave
+  B = np.fft.irfft(yfiltered)
+  # return results
+  plt.figure()
+  plt.plot(frequency,Y,'bo')
+  plt.plot(frequency, yfiltered,'ro')
+  return B, frequency
+```
+```python
+plt.figure()
+plt.plot(time,sumwave)
+plt.plot(time,filteredwave)
+```
+## Part 4: Read in wav file and analyze it
+This part of the lab has us read in 
