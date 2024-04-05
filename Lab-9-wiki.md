@@ -155,3 +155,28 @@ What changes, if any, would you recommend to the building code regarding the con
 I would recommend to not build a building within that range of stories. Additionally, I would recommend they use specific bracing techniques to sure up the building to prevent resonance. 
 ## Part 4: Summarize Your Results
 In conclusion, we have successfully analyzed the seismic data from the 1985 Mexico City earthquake. Overall, this lab was very insightful into taking in a data file, reading it in, and using its data to chart relationships, especially those of frequencies. 
+## Important plots
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/459484b1-5219-4772-882d-40dc178a45ca)
+
+A very cool plot showing the locations of earthquakes around the world. The cool thing is you can see the outlines of specific geographical locations like Africa.
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/fc5dae47-a04e-4318-bbec-a5685246e514)
+
+A histogram showing a breakdown of earthquakes and their specific magnitudes. The higher the magnitude, the less frequent they become. 
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/57522019-e970-4bdc-8b1a-d63072581d69)
+
+A subplot of acceleration, velocity, and displacement vs time. Note that the three graphs look similar. 
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/d057f451-30bc-4e98-a134-f3e392b2b395)
+
+A subplot of the frequency data.
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/8491d7ef-9e23-4b53-a4da-ee6644e7ce4e)
+
+Here is the same subplot but with the Nyquist frequency.
+
+![image](https://github.com/StephenMartino4/Computational-Physics/assets/113459280/243db732-2da2-4814-8fd3-30c3b966b86b)
+
+This subplot is the best because we trimmed off the unhelpful parts of the plot and focused on the area with a higher amplitude.
+
